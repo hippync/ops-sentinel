@@ -1,4 +1,7 @@
-# Ops Sentinel
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
+  <img src="docs/assets/banner-light.svg" width="100%" alt="Ops Sentinel, an AI-SRE safety gate built with Python, LangGraph, Terraform and AWS, currently paused. A small mark in reverse order, a dot, then a bar, then three squares, sits beside the tagline: AI proposes the fix. A gate decides.">
+</picture>
 
 A multi-agent AI-SRE system that compresses the investigation phase of an incident and hands the
 on-call engineer a **validated**, ready-to-review fix — with an explicit, inspectable safety gate
